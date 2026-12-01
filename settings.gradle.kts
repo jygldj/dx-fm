@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "LX FM"
+rootProject.name = "dx-fm"
 include(":app")
