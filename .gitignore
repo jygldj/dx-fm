@@ -1,0 +1,34 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/*/build
+*.log
+.externalNativeBuild
+.cxx
+
+# Root temporary testing artifacts
+/*.png
+/*.jpg
+/*.apk
+/app/*.png
+/.agents
+/QiShui
+/ui.xml
+/install-apk.bat
+
+# WeChat docs and promotion materials
+/docs/
+
+# 签名文件与口令，绝不能提交（本人 keystore 只放本地）
+keystore/
+keystore.properties
+app/keystore.properties
+*.jks
+*.keystore
+
+# 构建产物
+release/
+/app/release/
